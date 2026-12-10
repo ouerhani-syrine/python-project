@@ -1,0 +1,1 @@
+Nodes: 4000\nUndirected adjacency entries: 30000\nCSR storage bytes: 255492\nDense storage bytes: 64000000\nCSR multiplication seconds: 0.000278710000003457\nDense multiplication seconds: 0.01169672300000002\nMax numerical difference: 2.86102294921875e-06\n
